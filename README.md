@@ -2,6 +2,7 @@
 A collection of security resources relating to the Hydration (formerly HydraDX) blockchain:
 
 * [Audit Reports](/audit-reports)
+* [December 2026 address(0) incident post mortem](/post-mortems/2612_address0.md)
 * [Critical Vulnerability Reports](/criticals.md)
 * [Invariants Specification](/invariants)
 * [Mitigation Mechanisms](/mitigation_mechanisms.md) - a set of mechanisms designed to safeguard against economic exploits

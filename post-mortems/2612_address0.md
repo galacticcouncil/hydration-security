@@ -134,9 +134,12 @@ All times are UTC.
 | 05:25 | Hydration suspended XCM sending and execution. |
 | 06:09 | Technical Committee motion 436 paused EVM, permit, dispatcher, and cross-chain entry points. |
 | 06:12 | Technical Committee motion 437 paused new intents. |
+| 3 Dec, 16:50:48 | The Technical Committee reopened intent submission in [motion 442](https://hydration.subsquare.io/techcomm/proposals/442) at block 17,731,815. |
 | 19:49 | [Referendum 470](https://hydration.subsquare.io/referenda/470) authorized runtime spec 463. |
 | 22:11 | Runtime spec 463 was activated, closing the specially crafted account and EVM-origin exploit path. |
 | 22:29 | [Referendum 471](https://hydration.subsquare.io/referenda/471) removed the rogue emitter and repaid approximately $5.70 million using retained or returned assets. |
+| 3 Dec, 23:05:54 | The Technical Committee resumed cross-chain messaging and reopened EVM transactions, cross-chain transfers, liquidations, permit calls and the affected proxy functions in [motion 445](https://hydration.subsquare.io/techcomm/proposals/445) at block 17,741,365. Withdrawal limits remained in force. |
+| 4 Dec, 08:43:12 | In [motion 448](https://hydration.subsquare.io/techcomm/proposals/448), the Technical Committee reset the withdrawal lockdown and lifted the individual lockdowns on three stablecoin assets at block 17,756,661. |
 | 4 Dec, 09:28 | [Referendum 472](https://hydration.subsquare.io/referenda/472) isolated the apyUSD reserve and restored a direct Aave emergency-control path. |
 | 8 Dec, 22:26 | [Referendum 475](https://hydration.subsquare.io/referenda/475) settled the incident-related apyUSD bad debt, resolved affected apyUSD/HOLLAR loops, and closed the reserve to new supply and borrowing while preserving repayment and withdrawal. |
 | 11 Dec, 15:57 | Runtime spec 465 was activated after [referendum 476](https://hydration.subsquare.io/referenda/476), adding XCM and withdrawal-limiter defense in depth. |
